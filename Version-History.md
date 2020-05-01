@@ -1,4 +1,4 @@
-# Version 0.2 - May 1, 2020
+# Version 0.2.0 - May 1, 2020
 
 * Squares and rectangles
 * Adjacency - left, right, above, below
