@@ -63,8 +63,9 @@ Again, no explicit coordinates were specified.
 
 # User Guide
 
-[[Version History]]
+* [[Version History]]
 
 # Developer's Manual
 
-[[Release Process]]
+* [[Coding Conventions]]
+* [[Release Process]]
