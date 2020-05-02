@@ -4,20 +4,31 @@ Drawl is the world's best drawing language.
 
 Here's a simple example. The following code:
 
-    public static void main(String[] args) throws IOException {
-        Drawing drawing = new Drawing();
-        Shape shape1 = new Circle();
-        drawing.add(shape1);
-        Shape shape2 = new Circle();
-        drawing.add(shape2);
-        shape2.setRightOf(shape1);
-        Shape shape3 = new Circle();
-        drawing.add(shape3);
-        shape3.setRightOf(shape2);
-        drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg", 100, 100);
+    package com.aarrelaakso.drawl.examples;
+    
+    import com.aarrelaakso.drawl.Circle;
+    import com.aarrelaakso.drawl.Drawing;
+    
+    import java.io.IOException;
+    
+    public class ThreeCirclesHorizontal
+    {
+        public static void main(String[] args) throws IOException
+        {
+            Drawing drawing = new Drawing();
+            Circle circle1 = new Circle();
+            drawing.add(circle1);
+            Circle circle2 = new Circle();
+            drawing.add(circle2);
+            circle2.setRightOf(circle1);
+            Circle circle3 = new Circle();
+            drawing.add(circle3);
+            circle3.setRightOf(circle2);
+            drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg", 200, 200);
+        }
     }
 
 Gives us a drawing with three horizontally adjacent circles:
 
-![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/87ee9e6ef5864227c08c93dacbefb598e3b79bc5/docs/examples/images/ThreeCirclesHorizontal.svg)
+![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/3da668a7f6ea6688359bc352687aa27c6a762486/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg)
 
