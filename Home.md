@@ -24,11 +24,11 @@ Here's a simple example. The following code:
             Circle circle3 = new Circle();
             drawing.add(circle3);
             circle3.setRightOf(circle2);
-            drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg", 200, 200);
+            drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg", 200, 70);
         }
     }
 
 Gives us a drawing with three horizontally adjacent circles:
 
-![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/3da668a7f6ea6688359bc352687aa27c6a762486/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg)
+![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/299199cf69685270ae79ba8c3826aebcc427fa41/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg)
 
