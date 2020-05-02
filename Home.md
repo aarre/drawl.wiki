@@ -32,3 +32,26 @@ Gives us a drawing with three horizontally adjacent circles:
 
 ![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/299199cf69685270ae79ba8c3826aebcc427fa41/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg)
 
+And by simply changing `setRightOf()` to `setAbove()`, we get:
+
+
+    import com.aarrelaakso.drawl.Circle;
+    import com.aarrelaakso.drawl.Drawing;
+    
+    import java.io.IOException;
+    
+    public class ThreeCirclesVertical
+    {
+        public static void main(String[] args) throws IOException {
+            Drawing drawing = new Drawing();
+            Circle circle1 = new Circle();
+            drawing.add(circle1);
+            Circle circle2 = new Circle();
+            drawing.add(circle2);
+            circle2.setAbove(circle1);
+            Circle circle3 = new Circle();
+            drawing.add(circle3);
+            circle3.setAbove(circle2);
+            drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesVertical.svg", 70, 200);
+        }
+    }
