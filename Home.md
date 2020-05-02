@@ -32,8 +32,7 @@ Gives us a drawing with three horizontally adjacent circles:
 
 ![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/299199cf69685270ae79ba8c3826aebcc427fa41/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesHorizontal.svg)
 
-And by simply changing `setRightOf()` to `setAbove()`, we get:
-
+Note how we did not have to specify any coordinates to lay out this drawing. The only numbers we used were to specify the desired size of the final drawing. Moreover, by simply changing `setRightOf()` to `setAbove()` as follows:
 
     import com.aarrelaakso.drawl.Circle;
     import com.aarrelaakso.drawl.Drawing;
@@ -55,3 +54,8 @@ And by simply changing `setRightOf()` to `setAbove()`, we get:
             drawing.writeToFile("src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesVertical.svg", 70, 200);
         }
     }
+
+We get a drawing with three vertically adjacent circles instead!
+
+
+Again, no explicit coordinates were specified.
