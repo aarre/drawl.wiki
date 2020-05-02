@@ -19,5 +19,5 @@ Here's a simple example. The following code:
 
 Gives us a drawing with three horizontally adjacent circles:
 
-
+![Three horizontally adjacent circles](https://raw.githubusercontent.com/aarre/drawl/87ee9e6ef5864227c08c93dacbefb598e3b79bc5/docs/examples/images/ThreeCirclesHorizontal.svg)
 
