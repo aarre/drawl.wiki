@@ -1,6 +1,6 @@
-Welcome to the drawl wiki!
+Welcome to the drawl wiki! Drawl is the world's best drawing language.
 
-Drawl is the world's best drawing language.
+# Example 
 
 Here's a simple example. The following code:
 
@@ -60,3 +60,11 @@ We get a drawing with three vertically adjacent circles instead!
 ![Three vertically adjacent circles](https://raw.githubusercontent.com/aarre/drawl/3af1ab1a9e51640ecfe95d75b7df7c2d6c99476e/src/main/java/com/aarrelaakso/drawl/examples/ThreeCirclesVertical.svg)
 
 Again, no explicit coordinates were specified.
+
+# User Guide
+
+[[Version History]]
+
+# Developer's Manual
+
+[[Release Process]]
