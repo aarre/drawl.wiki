@@ -8,3 +8,7 @@ Others stand alone to various degrees. These include Asymptote, Graphviz, and Di
 == Arrows ==
 
 PSTricks offers kinds of arrowheads, as follows:<ref>Van Zandt, T. (2007). PSTricks User’s Guide (Version 1.5). http://mirror.las.iastate.edu/tex-archive/graphics/pstricks/base/doc/pst-user.pdf</ref>
+
+= References =
+
+<references/ >
