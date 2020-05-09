@@ -11,7 +11,7 @@ Others stand alone to various degrees. These include Asymptote, Graphviz, and Di
 
 Graphviz offers 41 unique arrowheads and allows using them in combination, for more than 3 million possible configurations.<ref>Arrow Shapes. (n.d.). Retrieved May 8, 2020, from https://www.graphviz.org/doc/info/arrows.html</ref>
 
-[[File:https://raw.githubusercontent.com/aarre/drawl/master/docs/images/arrowheads-graphviz.png]]
+[[https://raw.githubusercontent.com/aarre/drawl/master/docs/images/arrowheads-graphviz.png]]
 
 == PSTRicks ==
 
