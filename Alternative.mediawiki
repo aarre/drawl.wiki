@@ -18,7 +18,7 @@ Graphviz offers 41 unique arrowheads and allows using them in combination, for m
 
 == PSTRicks ==
 
-PSTricks offers kinds of arrowheads, as follows:<ref>Van Zandt, T. (2007). PSTricks User’s Guide (Version 1.5). http://mirror.las.iastate.edu/tex-archive/graphics/pstricks/base/doc/pst-user.pdf</ref>
+PSTricks offers 14 types of arrowheads, as follows (ignoring line ending options):<ref>Van Zandt, T. (2007). PSTricks User’s Guide (Version 1.5). http://mirror.las.iastate.edu/tex-archive/graphics/pstricks/base/doc/pst-user.pdf</ref>
 
 [[https://raw.githubusercontent.com/aarre/drawl/master/docs/images/arrowheads-pstricks.png|100px|Arrowheads in PSTricks]]
 
