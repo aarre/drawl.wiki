@@ -11,7 +11,7 @@ PSTricks offers kinds of arrowheads, as follows:<ref>Van Zandt, T. (2007). PSTri
 
 https://raw.githubusercontent.com/aarre/drawl/master/docs/images/arrowheads-pstricks.png
 
-Arrowheads in PSTricks]]
+Arrowheads in PSTricks
 
 = References =
 
