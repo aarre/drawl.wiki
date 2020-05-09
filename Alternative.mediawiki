@@ -11,4 +11,4 @@ PSTricks offers kinds of arrowheads, as follows:<ref>Van Zandt, T. (2007). PSTri
 
 = References =
 
-<references/ >
+<references/>
