@@ -7,6 +7,9 @@ Others stand alone to various degrees. These include Asymptote, Graphviz, and Di
 
 = Arrows =
 
+== Asymptote ==
+
+The Asymptote documentation<ref>Hammerlindl, A., Bowman, J., & Prince, T. (n.d.). Asymptote: The Vector Graphics Language (For Version 2.65). Retrieved May 8, 2020, from https://asymptote.sourceforge.io/asymptote.pdf</ref> does not say much about arrowheads, but it appears there are four types: <code>DefaultHead</code>, <code>SimpleHead</code>, <code>HookHead</code>, and <code>TeXHead</code>.
 == Graphviz ==
 
 Graphviz offers 41 unique arrowheads and allows using them in combination, for more than 3 million possible configurations.<ref>Arrow Shapes. (n.d.). Retrieved May 8, 2020, from https://www.graphviz.org/doc/info/arrows.html</ref>
